@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Reservum</RootNamespace>
+    <AssemblyName>Reservum</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src/Core/Money.fs" />
+    <Compile Include="src/Core/Date.fs" />
+    <Compile Include="src/Core/DayCount.fs" />
+    <Compile Include="src/Core/Interp.fs" />
+    <Compile Include="src/Actuarial/Mortality.fs" />
+    <Compile Include="src/Actuarial/Improvement.fs" />
+    <Compile Include="src/Actuarial/Discount.fs" />
+    <Compile Include="src/Actuarial/Commutation.fs" />
+    <Compile Include="src/Actuarial/Annuity.fs" />
+    <Compile Include="src/Actuarial/Policy.fs" />
+    <Compile Include="src/Actuarial/CashFlow.fs" />
+    <Compile Include="src/Risk/Bel.fs" />
+    <Compile Include="src/Risk/RiskMargin.fs" />
+    <Compile Include="src/Risk/Scr.fs" />
+    <Compile Include="src/Risk/Portfolio.fs" />
+    <Compile Include="src/Io/Csv.fs" />
+    <Compile Include="src/Io/CurveFile.fs" />
+    <Compile Include="src/Io/MortalityFile.fs" />
+    <Compile Include="src/Io/ModelPoint.fs" />
+    <Compile Include="src/Io/ResultWriter.fs" />
+    <Compile Include="src/Io/Audit.fs" />
+  </ItemGroup>
+</Project>
